@@ -1,35 +1,106 @@
 <!doctype html>
 <html lang="en-US">
   <head>
-    <link href="styles/style.css" rel="stylesheet" />
+    <!-- <meta> stuff -->
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width" />
-    <title>My test page</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
-      rel="stylesheet"
-    />
-    <script async src="scripts/main.js"></script>
+    <meta name="robots" content="noindex" />
+    <meta name="description" content="orisit37's website, hello" />
+    <title>Home - orisit37</title>
+    <!-- linking... -->
+    <link href="styles/style.css" rel="stylesheet" />
+    <script defer src="scripts/main.js"></script>
   </head>
   <body>
-    <h1>My main title</h1>
-    <img
-      src="images/hyperaislop-evanburgermeme.jpeg"
-      alt="A highly AI modified image of the evan burger meme."
-    />
-    <p>This is an AI generated meme.</p>
-    <p>It has</p>
-    <ul>
-      <li>laser eyes</li>
-      <li>flying burgers</li>
-      <li>stupid text</li>
-    </ul>
-    <p>..in the picture</p>
-    <a href="https://www.mozilla.org/en-US/about/manifesto/"
-      >Mozilla Manifesto</a
-    >
-    <button>Change user</button>
+    <div id="header">
+      <h1>orisit37</h1>
+      <ul>
+        <li><a href="index.html">home</a></li>
+        <li><a href="stuff.html">stuff</a></li>
+        <li><a href="doohick.html">doohickeys</a></li>
+      </ul>
+    </div>
+    <!-- end of #header -->
+    <div class="layout">
+      <main>
+        <p>
+          welcome to my website yo
+          <br />
+          it looks bad because theres no special thing that made the website,
+          like
+          <a href="https://straw.page">StrawPage</a> so thats why it looks bad
+        </p>
+        <hr />
+        <fieldset hidden>
+          <legend><i>things that happened</i></legend>
+          <article>
+            <h3>i got a dessa plushie!</h3>
+            <p>look at it dude omg</p>
+          </article>
+        </fieldset>
+
+        <hr />
+
+        <section>
+          <hgroup>
+            <h2>about me</h2>
+          </hgroup>
+          <p>im an idiot who does stuff, it could be;</p>
+          <ul>
+            <li>roblox games</li>
+            <li>drawing</li>
+            <li>and uhh..</li>
+            <li>idk</li>
+          </ul>
+        </section>
+        <section class="why-here">
+          <h2>why did i make this website</h2>
+          <p>cuz its for the funnies, ehehe</p>
+          <p>
+            but for the most part, this was to show off my html coding skills,
+            and i really wanted to make a website soo bad for my account so i
+            made one hosted on
+            <a
+              href="https://docs.github.com/en/pages/getting-started-with-github-pages"
+              >GitHub Pages</a
+            >. (its goated fr)
+          </p>
+        </section>
+        <!--end of .why-here-->
+      </main>
+
+      <aside>
+        <button>
+          Collapse (it doesnt work so wait till i know how to code in js)
+        </button>
+        <section class="stuff">
+          <h2>my things</h2>
+          <p>
+            try out my <a href="stuff.html">roblox games</a> (my other projects
+            are private, shh)
+          </p>
+          <ul>
+            <li>
+              <a
+                href="https://www.roblox.com/games/85911750530550/Obby-is-Slapping-tower"
+                ><img src="images/obbyisaslappingtower.jpeg" /> Obby is a
+                Slapping Tower</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://www.roblox.com/games/13137148971/item-asylum-lite"
+                ><img src="images/itemasylumlite.jpeg" /> item asylum lite</a
+              >
+            </li>
+          </ul>
+        </section>
+      </aside>
+    </div>
+    <!-- end of .layout -->
+    <footer>
+      <h1>orisit37</h1>
+      <p>theres nothing i want</p>
+    </footer>
   </body>
 </html>
